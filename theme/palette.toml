@@ -1,0 +1,10 @@
+[colors]
+bg        = "#242A30"
+bg_active = "#26484C"
+text      = "#C7C6BB"
+accent    = "#C77E16"
+active    = "#16A2A2"
+red       = "#B8605A"
+green     = "#7F9A6B"
+blue      = "#5F7F9F"
+magenta   = "#9A7592"

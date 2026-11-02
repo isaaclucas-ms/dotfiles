@@ -50,11 +50,12 @@ local fileManager = "nemo"
 -- Or execute your favorite apps at launch like this:
 --
 hl.on("hyprland.start", function () 
-   hl.exec_cmd("hyprpaper")
-   hl.exec_cmd("systemctl --user start hyprpolkitagent")
-   hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
-   hl.exec_cmd("mako")
-   hl.exec_cmd("qs")
+    hl.exec_cmd("hyprpaper")
+    hl.exec_cmd("systemctl --user start hyprpolkitagent")
+    hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
+    hl.exec_cmd("mako")
+    hl.exec_cmd("qs")
+    hl.exec_cmd("systemctl --user set-environment TERMCMD='foot -T file-chooser'")
 end)
 
 
@@ -250,7 +251,7 @@ hl.bind(mainMod .. " + D",             hl.dsp.exec_cmd(fileManager))
 -- mod + E           -> open yazi
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd("foot zsh -ic 'yazi'"))
 -- mod + B           -> open zen
-hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("zen-browser"), { locked = true })
+hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("zen-browser"))
 -- mod + O           -> open obsidian
 hl.bind(mainMod .. " + O", hl.dsp.exec_cmd("obsidian"))
 -- mod + M           -> open myx
@@ -259,6 +260,8 @@ hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("foot zsh -ic 'myx'"))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 -- Open Menu
 --hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd(menu))
+-- mod + F           -> toggle fullscreen
+hl.bind(mainMod .. " + F",             hl.dsp.window.fullscreen())
 -- ToggleSplit
 hl.bind(mainMod .. " + T", hl.dsp.layout("togglesplit"))    -- dwindle only
 --hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
@@ -275,6 +278,19 @@ hl.bind(mainMod .. " + SHIFT + left",  hl.dsp.window.move({ direction = "left" }
 hl.bind(mainMod .. " + SHIFT + down",  hl.dsp.window.move({ direction = "down" }))
 hl.bind(mainMod .. " + SHIFT + up",    hl.dsp.window.move({ direction = "up" }))
 hl.bind(mainMod .. " + SHIFT + right", hl.dsp.window.move({ direction = "right" }))
+
+-- Vim-style focus
+hl.bind(mainMod .. " + h", hl.dsp.focus({ direction = "left" }))
+hl.bind(mainMod .. " + j", hl.dsp.focus({ direction = "down" }))
+hl.bind(mainMod .. " + k", hl.dsp.focus({ direction = "up" }))
+hl.bind(mainMod .. " + l", hl.dsp.focus({ direction = "right" }))
+
+-- Vim-style window moving
+hl.bind(mainMod .. " + SHIFT + h", hl.dsp.window.move({ direction = "left" }))
+hl.bind(mainMod .. " + SHIFT + j", hl.dsp.window.move({ direction = "down" }))
+hl.bind(mainMod .. " + SHIFT + k", hl.dsp.window.move({ direction = "up" }))
+hl.bind(mainMod .. " + SHIFT + l", hl.dsp.window.move({ direction = "right" }))
+
 
 
 -- Switch workspaces with mainMod + [0-9]
@@ -340,16 +356,22 @@ hl.bind(mainMod .. " + P", hl.dsp.submap("power"))
 hl.define_submap("power", function()
 --hl.bind("l", hl.dsp.exec_cmd("hyprlock"))
 hl.bind("l", hl.dsp.submap("reset"))
+hl.bind("l", hl.dsp.submap("reset"))
 
 hl.bind("x", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
+hl.bind("x", hl.dsp.submap("reset"))
 
 hl.bind("h", hl.dsp.exec_cmd("systemctl hibernate"))
+hl.bind("h", hl.dsp.submap("reset"))
 
 hl.bind("r", hl.dsp.exec_cmd("systemctl reboot"))
+hl.bind("r", hl.dsp.submap("reset"))
 
 hl.bind("p", hl.dsp.exec_cmd("systemctl poweroff"))
+hl.bind("p", hl.dsp.submap("reset"))
 
 hl.bind("s", hl.dsp.exec_cmd("systemd-inhibit --what=sleep --who=\"manual-suspend\" --why=\"User requested suspend\" --mode=block systemctl suspend"))
+hl.bind("s", hl.dsp.submap("reset"))
 
 hl.bind("escape", hl.dsp.submap("reset"))
 end)
@@ -404,6 +426,14 @@ hl.window_rule({
     },
 
     no_focus = true,
+})
+
+hl.window_rule({
+    name  = "file-chooser",
+    match = { title = "^file-chooser$" },
+    float = true,
+    center = true,
+    size  = "900 600",
 })
 
 -- Layer rules also return a handle.

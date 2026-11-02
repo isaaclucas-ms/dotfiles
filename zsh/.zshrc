@@ -130,3 +130,21 @@ export EDITOR="code --wait"
 export VISUAL="code --wait"
 # SLSsteam: Add wrapper to PATH
 export PATH="$HOME/.local/share/SLSsteam/path:$PATH"
+
+
+
+source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+
+# valid commands in your teal (ANSI 6)
+ZSH_HIGHLIGHT_STYLES[command]='fg=6'
+ZSH_HIGHLIGHT_STYLES[builtin]='fg=6'
+ZSH_HIGHLIGHT_STYLES[alias]='fg=6'
+ZSH_HIGHLIGHT_STYLES[function]='fg=6'
+ZSH_HIGHLIGHT_STYLES[precommand]='fg=6'      # sudo, nohup, etc.
+
+# things that don't exist / errors in red (ANSI 1)
+ZSH_HIGHLIGHT_STYLES[unknown-token]='fg=1'
+
+# options like -S or --needed in orange (ANSI 3)
+ZSH_HIGHLIGHT_STYLES[single-hyphen-option]='fg=3'
+ZSH_HIGHLIGHT_STYLES[double-hyphen-option]='fg=3'

@@ -110,6 +110,8 @@ alias grep='grep --color=auto'
 alias pbcopt='wl-copy'
 alias pbpaste='wl-paste'
 alias vs="code"
+alias wave='hyprctl hyprpaper wallpaper "HDMI-A-1,/home/isaac/Downloads/wave.jpg"'
+alias crystal='hyprctl hyprpaper wallpaper "HDMI-A-1,/home/isaac/Downloads/Goddess-Mode.png"'
 
 # prompt: directory in teal, > in orange
 PROMPT='%F{6}%~%f %F{3}>%f '
@@ -132,6 +134,9 @@ export VISUAL="code --wait"
 export PATH="$HOME/.local/share/SLSsteam/path:$PATH"
 
 
+# Map Ctrl + Left/Right Arrows for moving between words
+bindkey '^[[1;5D' backward-word
+bindkey '^[[1;5C' forward-word
 
 source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 

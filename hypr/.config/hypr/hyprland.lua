@@ -52,6 +52,7 @@ local fileManager = "nemo"
 hl.on("hyprland.start", function () 
     hl.exec_cmd("hyprpaper")
     hl.exec_cmd("systemctl --user start hyprpolkitagent")
+    hl.exec_cmd("hyprctl setcursor catppuccin-mocha-dark-cursors 24") 
     hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
     hl.exec_cmd("mako")
     hl.exec_cmd("qs")
@@ -65,8 +66,11 @@ end)
 
 -- See https://wiki.hypr.land/configuring/core/environment-variables/
 
+hl.env("XCURSOR_THEME", "catppuccin-mocha-dark-cursors")
 hl.env("XCURSOR_SIZE", "24")
+hl.env("HYPRCURSOR_THEME", "catppuccin-mocha-dark-cursors")
 hl.env("HYPRCURSOR_SIZE", "24")
+
 hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
 hl.env("GTK_USE_PORTAL", "1")
 
@@ -178,7 +182,7 @@ hl.config({
 -- See https://wiki.hypr.land/configuring/layouts/master-layout/ for more
 hl.config({
     master = {
-        new_status = "master",
+        new_status = "slave",
     },
 })
 
@@ -300,12 +304,6 @@ for i = 1, 10 do
     hl.bind(mainMod .. " + " .. key,             hl.dsp.focus({ workspace = i}))
     hl.bind(mainMod .. " + SHIFT + " .. key,     hl.dsp.window.move({ workspace = i }))
 end
-
--- Layout controls & Groups
-hl.bind(mainMod .. " + S", hl.dsp.exec_cmd("hyprctl dispatch changegroupactive"))
-hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd("hyprctl dispatch togglegroup"))
-hl.bind(mainMod .. " + CTRL + S", hl.dsp.exec_cmd("hyprctl dispatch moveoutofgroup"))
-hl.bind(mainMod .. " + SHIFT + E", hl.dsp.layout("orientationnext"))
 
 
 -- Scroll through existing workspaces with mainMod + scroll

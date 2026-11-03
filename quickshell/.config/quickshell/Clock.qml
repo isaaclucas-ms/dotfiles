@@ -1,0 +1,16 @@
+import Quickshell
+import QtQuick
+
+Text {
+    color: Theme.text
+    font.family: Theme.font
+    font.pixelSize: Theme.fontSize
+
+    SystemClock {
+        id:clock
+        precision: SystemClock.Minutes
+    }
+
+    text: "[ "+ Qt.formatDateTime(clock.date, "hh:mm") + " ]"
+
+}

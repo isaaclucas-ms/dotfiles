@@ -101,7 +101,7 @@ hl.env("GTK_USE_PORTAL", "1")
 hl.config({
     general = {
         gaps_in  = 0,
-        gaps_out = 20,
+        gaps_out = 15,
 
         border_size = 1,
 
@@ -116,7 +116,7 @@ hl.config({
         -- Please see https://wiki.hypr.land/configuring/extra/tearing/ before you turn this on
         allow_tearing = false,
 
-        layout = "dwindle",
+        layout = "master",
     },
 
     decoration = {

@@ -7,10 +7,12 @@ Text {
     font.pixelSize: Theme.fontSize
 
     SystemClock {
-        id:clock
+        id: clock
         precision: SystemClock.Minutes
     }
 
-    text: "[ "+ Qt.formatDateTime(clock.date, "hh:mm") + " ]"
+    text: "[ " + Qt.formatDateTime(clock.date, "hh:mm") + " ]"
+
+
 
 }

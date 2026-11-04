@@ -55,6 +55,7 @@ hl.on("hyprland.start", function ()
     hl.exec_cmd("hyprctl setcursor catppuccin-mocha-dark-cursors 24") 
     hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
     hl.exec_cmd("mako")
+    hl.env("QS_NO_RELOAD_POPUP", "1")
     hl.exec_cmd("qs")
     hl.exec_cmd("systemctl --user set-environment TERMCMD='foot -T file-chooser'")
 end)
@@ -263,7 +264,7 @@ hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("foot zsh -ic 'myx'"))
 -- Float Window
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 -- Open Menu
---hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd(menu))
+hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd("qs ipc call launcher toggle"))
 -- mod + F           -> toggle fullscreen
 hl.bind(mainMod .. " + F",             hl.dsp.window.fullscreen())
 -- ToggleSplit

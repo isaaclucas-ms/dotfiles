@@ -109,10 +109,14 @@ alias ls='ls --color=auto'
 alias grep='grep --color=auto'
 alias pbcopt='wl-copy'
 alias pbpaste='wl-paste'
-alias vs="code"
+alias vs="code && exit"
+
 alias wave='hyprctl hyprpaper wallpaper "HDMI-A-1,/home/isaac/Downloads/wave.jpg"'
 alias crystal='hyprctl hyprpaper wallpaper "HDMI-A-1,/home/isaac/Downloads/Goddess-Mode.png"'
-
+alias blue='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/my-antiquity-theme/dot-files/hypr/wallpapers/ruan-jia-ruan-jia-logo3.jpg"'
+alias stars='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/my-antiquity-theme/dot-files/hypr/wallpapers/oc_the_blackboard.png"'
+alias elise='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/my-antiquity-theme/dot-files/hypr/wallpapers/terence-cantal-elise.jpg"'
+alias morgana='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/my-antiquity-theme/dot-files/hypr/wallpapers/terence-cantal-spirit-blossom-morgana.jpg"'
 # prompt: directory in teal, > in orange
 PROMPT='%F{6}%~%f %F{3}>%f '
 

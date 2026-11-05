@@ -102,7 +102,7 @@ hl.env("GTK_USE_PORTAL", "1")
 hl.config({
     general = {
         gaps_in  = 0,
-        gaps_out = 15,
+        gaps_out = 10,
 
         border_size = 1,
 

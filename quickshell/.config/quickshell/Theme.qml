@@ -9,5 +9,5 @@ Singleton {
     readonly property color accent:   "#C77E16"
     readonly property color active:   "#16A2A2"
     readonly property string font:    "IBM Plex Mono"
-    readonly property int fontSize:   20
+    readonly property int fontSize:   18
 }

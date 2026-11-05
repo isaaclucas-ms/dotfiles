@@ -25,7 +25,7 @@ PanelWindow {
         right: true
     }
     
-    implicitHeight: 33
+    implicitHeight: 36
     color: "transparent"
 
     //CENTER
@@ -37,20 +37,23 @@ PanelWindow {
     Row {
         visible: !bar.launcherOpen
         anchors.left: parent.left
-        anchors.leftMargin: 20
+        anchors.leftMargin: 15
         anchors.verticalCenter: parent.verticalCenter
         spacing: 16
 
+        Divisor {}
         //WORKSPACES
         Workspaces {}
         //CURRENT PLAYING
         Playing {}
+
+        Divisor {}
     }
     //Launcher
     Launcher {
     visible: bar.launcherOpen
     anchors.left: parent.left
-    anchors.leftMargin: 20
+    anchors.leftMargin: 15
     anchors.verticalCenter: parent.verticalCenter
     onClosed: bar.launcherOpen = false
     }
@@ -59,10 +62,11 @@ PanelWindow {
     //RIGHT
     Row {
         anchors.right: parent.right
-        anchors.rightMargin: 20
+        anchors.rightMargin: 15
         anchors.verticalCenter: parent.verticalCenter
         spacing: 12
 
+        Divisor {}
         //TRAY
 
         //VOLUME
@@ -71,6 +75,8 @@ PanelWindow {
         Wifi {}
         //CLOCK
         Clock {}
+
+        Divisor {}
         
 
     }

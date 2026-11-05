@@ -5,8 +5,8 @@ import QtQuick
 Rectangle {
     id: root
 
-    property int padX: 12
-    property int padY: 3
+    property int padX: 15
+    property int padY: 4
 
     width: label.implicitWidth + padX * 2
     height: label.implicitHeight + padY * 2

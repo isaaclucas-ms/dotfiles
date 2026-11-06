@@ -123,6 +123,7 @@ alias stars='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/my-antiquity-t
 alias elise='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/my-antiquity-theme/dot-files/hypr/wallpapers/terence-cantal-elise.jpg"'
 alias morgana='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/my-antiquity-theme/dot-files/hypr/wallpapers/terence-cantal-spirit-blossom-morgana.jpg"'
 alias swordgirl='hyprctl hyprpaper wallpaper "HDMI-A-1,/home/isaac/Downloads/swordgirl.jpg"'
+
 # prompt: directory in teal, > in orange
 PROMPT='%F{6}%~%f %F{3}>%f '
 

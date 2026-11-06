@@ -34,12 +34,19 @@ PanelWindow {
         right: true
     }
     
-    implicitHeight: 36
-    color: "transparent"
+    implicitHeight: 30
+    color: Theme.bg
 
     //CENTER
-    ShrineMenu.Shrine {
+    Row {
         anchors.centerIn: parent
+        anchors.verticalCenter: parent.verticalCenter
+        spacing: 10
+
+        Divisor {}
+        ShrineMenu.Shrine {}
+
+        Divisor {}
     }
 
     //LEFT
@@ -57,8 +64,6 @@ PanelWindow {
         Playing {}
 
         Submap {anchors.verticalCenter: parent.verticalCenter}
-
-        Divisor {}
     }
     //Launcher
     AppLauncher.Launcher {
@@ -77,7 +82,6 @@ PanelWindow {
         anchors.verticalCenter: parent.verticalCenter
         spacing: 12
 
-        Divisor {}
         //TRAY
 
         //VOLUME

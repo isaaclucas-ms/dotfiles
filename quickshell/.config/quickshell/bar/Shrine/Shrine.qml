@@ -24,8 +24,8 @@ Rectangle {
         }
     }
 
-    property int padX: 15
-    property int padY: 4
+    property int padX: 10
+    property int padY: 1
 
     property bool menuOpen: false
     property real menuTabX: 0
@@ -37,6 +37,7 @@ Rectangle {
     color: "transparent"
     border.color: Theme.text
     border.width: 1
+    anchors.verticalCenter: parent.verticalCenter
 
     Text {
         id: label

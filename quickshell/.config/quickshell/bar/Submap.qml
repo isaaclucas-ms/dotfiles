@@ -9,6 +9,7 @@ Text {
     // Set a default string for when no submap (or the global map) is active
     text: "" 
     color: Theme.accent
+    anchors.verticalCenter: parent.verticalCenter
 
     Connections {
         target: Hyprland

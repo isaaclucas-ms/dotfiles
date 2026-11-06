@@ -168,7 +168,7 @@ PopupWindow {
 
             // ----- wifi rows -----
             Repeater {
-                model: menu.tab === "wifi" ? menu.networks.slice(0, 8) : []
+                model: menu.tab === "wifi" ? menu.networks.slice(0, 4) : []
 
                 delegate: Rectangle {
                     id: wrow
@@ -206,7 +206,7 @@ PopupWindow {
 
             // ----- bluetooth rows -----
             Repeater {
-                model: menu.tab === "bluetooth" ? menu.btDevices.slice(0, 8) : []
+                model: menu.tab === "bluetooth" ? menu.btDevices.slice(0, 4) : []
 
                 delegate: Rectangle {
                     id: brow

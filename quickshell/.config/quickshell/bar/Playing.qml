@@ -21,6 +21,7 @@ Text {
     color: Theme.active
     font.family: Theme.font
     font.pixelSize: Theme.fontSize
+    anchors.verticalCenter: parent.verticalCenter
 
     MouseArea {
         anchors.fill: parent

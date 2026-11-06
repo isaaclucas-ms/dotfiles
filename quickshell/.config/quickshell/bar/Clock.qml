@@ -6,6 +6,7 @@ Text {
     color: Theme.text
     font.family: Theme.font
     font.pixelSize: Theme.fontSize
+    anchors.verticalCenter: parent.verticalCenter
 
     SystemClock {
         id: clock

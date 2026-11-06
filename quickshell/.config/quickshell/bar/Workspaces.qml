@@ -5,6 +5,7 @@ import ".."
 
 Row {
     spacing: 10
+    anchors.verticalCenter: parent.verticalCenter
 
     Repeater {
         // keep real workspaces only, sorted by number

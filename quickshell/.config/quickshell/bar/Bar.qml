@@ -2,6 +2,10 @@ import Quickshell
 import QtQuick
 import Quickshell.Io
 import Quickshell.Wayland
+import "./AppLauncher/" as AppLauncher
+import "./Shrine/" as ShrineMenu
+import "./Wifi/" as Wifi
+import ".."
 
 PanelWindow {
     id: bar
@@ -19,6 +23,11 @@ PanelWindow {
         }
     }
 
+    Wifi.WifiBluetoothMenu {
+    id: netMenu
+    anchor.window: bar
+    }
+
     anchors {
         top: true
         left: true
@@ -29,7 +38,7 @@ PanelWindow {
     color: "transparent"
 
     //CENTER
-    Shrine {
+    ShrineMenu.Shrine {
         anchors.centerIn: parent
     }
 
@@ -47,10 +56,12 @@ PanelWindow {
         //CURRENT PLAYING
         Playing {}
 
+        Submap {anchors.verticalCenter: parent.verticalCenter}
+
         Divisor {}
     }
     //Launcher
-    Launcher {
+    AppLauncher.Launcher {
     visible: bar.launcherOpen
     anchors.left: parent.left
     anchors.leftMargin: 15
@@ -72,7 +83,7 @@ PanelWindow {
         //VOLUME
         Volume {}
         //WIFI
-        Wifi {}
+        Wifi.Wifi { onClicked: netMenu.visible = !netMenu.visible }
         //CLOCK
         Clock {}
 

@@ -1,5 +1,6 @@
 import Quickshell
 import QtQuick
+import ".."
 
 Text {
     color: Theme.text

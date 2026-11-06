@@ -269,8 +269,8 @@ hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd("qs ipc call launcher toggle"))
 hl.bind(mainMod .. " + F",             hl.dsp.window.fullscreen())
 -- ToggleSplit
 hl.bind(mainMod .. " + T", hl.dsp.layout("togglesplit"))    -- dwindle only
---hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
-
+-- Toggles Power Menu Shrine
+hl.bind("SUPER + ESCAPE", hl.dsp.exec_cmd("qs ipc call shrine toggle"))
 
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))
@@ -326,8 +326,8 @@ hl.bind("CTRL + Print", hl.dsp.exec_cmd('grim -g "$(slurp)" - | wl-copy && notif
 
 -- MODES
 -- 1. Window Resize Mode (with repeating flags)
-hl.bind(mainMod .. " + R", hl.dsp.submap("window-resize"))
-hl.define_submap("window-resize", function()
+hl.bind(mainMod .. " + R", hl.dsp.submap("WINDOW-RESIZE"))
+hl.define_submap("WINDOW-RESIZE", function()
 hl.bind("h", hl.dsp.window.resize({ x = -10, y = 0, relative = true }), { repeating = true })
 hl.bind("l", hl.dsp.window.resize({ x = 10, y = 0, relative = true }), { repeating = true })
 hl.bind("j", hl.dsp.window.resize({ x = 0, y = 10, relative = true }), { repeating = true })
@@ -347,12 +347,12 @@ hl.bind("escape", hl.dsp.submap("reset"))
 hl.bind("return", hl.dsp.submap("reset"))
 hl.bind("q", hl.dsp.submap("reset"))
 hl.bind("r", hl.dsp.submap("reset"))
-hl.bind(mainMod .. " + w", hl.dsp.submap("reset"))
+hl.bind(mainMod .. " + w", hl.dsp.submap("RESET"))
 end)
 
 -- 2. Power Menu Mode
-hl.bind(mainMod .. " + P", hl.dsp.submap("power"))
-hl.define_submap("power", function()
+hl.bind(mainMod .. " + P", hl.dsp.submap("POWER"))
+hl.define_submap("POWER", function()
 --hl.bind("l", hl.dsp.exec_cmd("hyprlock"))
 hl.bind("l", hl.dsp.submap("reset"))
 hl.bind("l", hl.dsp.submap("reset"))

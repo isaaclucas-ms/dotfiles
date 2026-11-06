@@ -1,5 +1,6 @@
 import Quickshell
+import "bar" as Taskbar
 
 ShellRoot {
-    Bar {}
+    Taskbar.Bar {}
 }

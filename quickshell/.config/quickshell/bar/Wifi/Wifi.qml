@@ -1,12 +1,21 @@
 import Quickshell
 import Quickshell.Io
 import QtQuick
+import "../.."
 
 Text {
     id: root
     color: Theme.text
     font.family: Theme.font
     font.pixelSize: Theme.fontSize
+
+    signal clicked()
+
+    MouseArea {
+        anchors.fill: parent
+        cursorShape: Qt.PointingHandCursor
+        onClicked: root.clicked()
+    }
 
     // 1. Where we store the result
     property string ssid: ""

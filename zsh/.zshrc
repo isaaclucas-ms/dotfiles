@@ -73,7 +73,10 @@ ZSH_THEME="robbyrussell"
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
-plugins=(git)
+plugins=(
+    git
+    zsh-shift-select
+)
 
 source $ZSH/oh-my-zsh.sh
 
@@ -110,7 +113,9 @@ alias grep='grep --color=auto'
 alias pbcopt='wl-copy'
 alias pbpaste='wl-paste'
 alias vs="code && exit"
+alias bluetoothON="sudo systemctl enable --now bluetooth"
 
+alias wallpapers='echo "wave crystal blue stars elise morgana"'
 alias wave='hyprctl hyprpaper wallpaper "HDMI-A-1,/home/isaac/Downloads/wave.jpg"'
 alias crystal='hyprctl hyprpaper wallpaper "HDMI-A-1,/home/isaac/Downloads/Goddess-Mode.png"'
 alias blue='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/my-antiquity-theme/dot-files/hypr/wallpapers/ruan-jia-ruan-jia-logo3.jpg"'

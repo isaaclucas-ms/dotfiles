@@ -1,6 +1,7 @@
 import Quickshell
 import Quickshell.Hyprland
 import QtQuick
+import ".."
 
 Row {
     spacing: 10
@@ -14,7 +15,7 @@ Row {
         Text {
             required property var modelData
 
-            text: TextUtils.toRomanNumeral(modelData.id)
+            text: modelData.id
             color: modelData.focused ? Theme.accent : Theme.text
             font.family: Theme.font
             font.pixelSize: Theme.fontSize

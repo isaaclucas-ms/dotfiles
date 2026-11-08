@@ -68,6 +68,7 @@ Row {
             anchors.fill: parent
             anchors.margins: -8
             hoverEnabled: true
+            cursorShape: Qt.PointingHandCursor
             onClicked: { root.expanded = !root.expanded; popup.visible = false }
         }
     }
@@ -88,7 +89,7 @@ Row {
                 width: 20
                 height: 20
                 acceptedButtons: Qt.LeftButton | Qt.RightButton | Qt.MiddleButton
-
+                cursorShape: Qt.PointingHandCursor
                 onClicked: event => {
                     const it = slot.modelData
                     console.log("tray click:", it.id, "|", it.title, "| button", event.button,
@@ -161,6 +162,7 @@ Row {
                         id: backMouse
                         anchors.fill: parent
                         hoverEnabled: true
+                        cursorShape: Qt.PointingHandCursor
                         onClicked: root.menuStack = root.menuStack.slice(0, -1)
                     }
                 }
@@ -216,6 +218,7 @@ Row {
                                 id: rowMouse
                                 anchors.fill: parent
                                 hoverEnabled: true
+                                cursorShape: Qt.PointingHandCursor
                                 enabled: entry.modelData.enabled
                                 onClicked: {
                                     if (entry.modelData.hasChildren) {

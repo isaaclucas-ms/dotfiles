@@ -83,7 +83,10 @@ PanelWindow {
         spacing: 12
 
         //TRAY
-
+        Tray {
+            anchors.verticalCenter: parent.verticalCenter
+            barWindow: bar
+        }
         //VOLUME
         Volume {}
         //WIFI

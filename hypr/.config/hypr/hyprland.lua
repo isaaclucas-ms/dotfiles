@@ -183,7 +183,7 @@ hl.config({
 -- See https://wiki.hypr.land/configuring/layouts/master-layout/ for more
 hl.config({
     master = {
-        new_status = "slave",
+        new_status = "master",
     },
 })
 

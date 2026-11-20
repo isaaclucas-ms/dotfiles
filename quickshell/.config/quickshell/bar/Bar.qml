@@ -55,7 +55,7 @@ PanelWindow {
         anchors.left: parent.left
         anchors.leftMargin: 15
         anchors.verticalCenter: parent.verticalCenter
-        spacing: 16
+        spacing: 20
 
         Divisor {}
         //WORKSPACES
@@ -80,7 +80,7 @@ PanelWindow {
         anchors.right: parent.right
         anchors.rightMargin: 15
         anchors.verticalCenter: parent.verticalCenter
-        spacing: 12
+        spacing: 20
 
         //TRAY
         Tray {

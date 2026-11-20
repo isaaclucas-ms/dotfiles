@@ -1,0 +1,4 @@
+[[mgr.prepend_keymap]]
+on = "<C-n>"
+run = 'shell -- /usr/bin/dragon-drop -x -i -T "%s"'
+desc = "Drag and drop selected files"

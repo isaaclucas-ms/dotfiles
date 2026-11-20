@@ -116,13 +116,13 @@ alias vs="code && exit"
 alias bluetoothON="sudo systemctl enable --now bluetooth"
 
 alias wallpapers='echo "wave crystal blue stars swordgirl elise morgana"'
-alias wave='hyprctl hyprpaper wallpaper "HDMI-A-1,/home/isaac/Downloads/wave.jpg"'
-alias crystal='hyprctl hyprpaper wallpaper "HDMI-A-1,/home/isaac/Downloads/Goddess-Mode.png"'
-alias blue='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/my-antiquity-theme/dot-files/hypr/wallpapers/ruan-jia-ruan-jia-logo3.jpg"'
-alias stars='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/my-antiquity-theme/dot-files/hypr/wallpapers/oc_the_blackboard.png"'
-alias elise='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/my-antiquity-theme/dot-files/hypr/wallpapers/terence-cantal-elise.jpg"'
-alias morgana='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/my-antiquity-theme/dot-files/hypr/wallpapers/terence-cantal-spirit-blossom-morgana.jpg"'
-alias swordgirl='hyprctl hyprpaper wallpaper "HDMI-A-1,/home/isaac/Downloads/swordgirl.jpg"'
+alias wave='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/wallpapers/wave.jpg"'
+alias crystal='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/wallpapers/Goddess-Mode.png"'
+alias blue='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/wallpapers/ruan-jia-ruan-jia-logo3.jpg"'
+alias stars='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/wallpapers/oc_the_blackboard.png"'
+alias elise='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/wallpapers/terence-cantal-elise.jpg"'
+alias morgana='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/wallpapers/terence-cantal-spirit-blossom-morgana.jpg"'
+alias swordgirl='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/wallpapers/swordgirl.jpg"'
 
 # prompt: directory in teal, > in orange
 PROMPT='%F{6}%~%f %F{3}>%f '

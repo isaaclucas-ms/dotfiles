@@ -29,7 +29,11 @@ hl.monitor({
     scale    = "auto",
 })
 
-
+hl.config({
+    cursor = {
+        no_hardware_cursors = true,
+    },
+})
 ---------------------
 ---- MY PROGRAMS ----
 ---------------------
@@ -102,7 +106,7 @@ hl.env("GTK_USE_PORTAL", "1")
 hl.config({
     general = {
         gaps_in  = 0,
-        gaps_out = 10,
+        gaps_out = 20,
 
         border_size = 1,
 
@@ -247,20 +251,20 @@ hl.config({
 local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 
 -- Example binds, see https://wiki.hypr.land/configuring/core/binds/ for more
-hl.bind(mainMod .. " + Return", hl.dsp.exec_cmd(terminal))
+hl.bind(mainMod .. " + Return", hl.dsp.exec_cmd(terminal, { float = true }))
 local closeWindowBind = hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 -- closeWindowBind:set_enabled(false)
 --hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
 -- mod + D          -> open file manager
-hl.bind(mainMod .. " + D",             hl.dsp.exec_cmd(fileManager))
+hl.bind(mainMod .. " + D",             hl.dsp.exec_cmd(fileManager, { float = true }))
 -- mod + E           -> open yazi
-hl.bind(mainMod .. " + E", hl.dsp.exec_cmd("foot zsh -ic 'yazi'"))
+hl.bind(mainMod .. " + E", hl.dsp.exec_cmd("foot zsh -ic 'yazi'", { float = true }))
 -- mod + B           -> open zen
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("zen-browser"))
 -- mod + O           -> open obsidian
 hl.bind(mainMod .. " + O", hl.dsp.exec_cmd("obsidian"))
 -- mod + M           -> open myx
-hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("foot zsh -ic 'myx'"))
+hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("foot zsh -ic 'myx'", { float = true }))
 -- Float Window
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 -- Open Menu

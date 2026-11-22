@@ -35,7 +35,7 @@ PanelWindow {
     }
     
     implicitHeight: 30
-    color: Theme.bg
+    color: "transparent"
 
     //CENTER
     Row {

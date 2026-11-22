@@ -106,7 +106,7 @@ hl.env("GTK_USE_PORTAL", "1")
 hl.config({
     general = {
         gaps_in  = 0,
-        gaps_out = 20,
+        gaps_out = 15,
 
         border_size = 1,
 
@@ -187,7 +187,7 @@ hl.config({
 -- See https://wiki.hypr.land/configuring/layouts/master-layout/ for more
 hl.config({
     master = {
-        new_status = "master",
+        new_status = "slave",
     },
 })
 
@@ -251,7 +251,7 @@ hl.config({
 local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 
 -- Example binds, see https://wiki.hypr.land/configuring/core/binds/ for more
-hl.bind(mainMod .. " + Return", hl.dsp.exec_cmd(terminal, { float = true }))
+hl.bind(mainMod .. " + Return", hl.dsp.exec_cmd(terminal))
 local closeWindowBind = hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 -- closeWindowBind:set_enabled(false)
 --hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))

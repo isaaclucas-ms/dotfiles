@@ -35,7 +35,7 @@ PanelWindow {
     }
     
     implicitHeight: 30
-    color: "transparent"
+    color: "#CC242A30"
 
     //CENTER
     Row {

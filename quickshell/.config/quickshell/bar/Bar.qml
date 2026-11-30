@@ -36,7 +36,7 @@ PanelWindow {
     
     implicitHeight: 30
     color: "#CC242A30"
-
+    //color: "transparent"
     //CENTER
     Row {
         anchors.centerIn: parent

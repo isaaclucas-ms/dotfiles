@@ -108,10 +108,10 @@ hl.config({
         gaps_in  = 0,
         gaps_out = 15,
 
-        border_size = 1,
+        border_size = 2,
 
         col = {
-            active_border   = "rgba(16A2A2ff)",
+            active_border   = "rgba(B22222ff)",
             inactive_border = "rgba(26484Cff)",
         },
 
@@ -263,6 +263,8 @@ hl.bind(mainMod .. " + E", hl.dsp.exec_cmd("foot zsh -ic 'yazi'", { float = true
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("zen-browser"))
 -- mod + O           -> open obsidian
 hl.bind(mainMod .. " + O", hl.dsp.exec_cmd("obsidian"))
+-- mod + W           -> open Waypaper
+hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("waypaper"))
 -- mod + M           -> open myx
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("foot zsh -ic 'myx'", { float = true }))
 -- Float Window

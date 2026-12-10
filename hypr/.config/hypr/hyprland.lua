@@ -251,7 +251,7 @@ hl.config({
 local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 
 -- Example binds, see https://wiki.hypr.land/configuring/core/binds/ for more
-hl.bind(mainMod .. " + Return", hl.dsp.exec_cmd(terminal))
+hl.bind(mainMod .. " + Return", hl.dsp.exec_cmd(terminal, {float = true }))
 local closeWindowBind = hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 -- closeWindowBind:set_enabled(false)
 --hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
@@ -264,9 +264,10 @@ hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("zen-browser"))
 -- mod + O           -> open obsidian
 hl.bind(mainMod .. " + O", hl.dsp.exec_cmd("obsidian"))
 -- mod + W           -> open Waypaper
-hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("waypaper"))
+hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("waypaper", { float = true }))
 -- mod + M           -> open myx
-hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("foot zsh -ic 'myx'", { float = true }))
+--hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("foot zsh -ic 'myx'", { float = true }))
+
 -- Float Window
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 -- Open Menu

@@ -116,7 +116,7 @@ alias vs="code && exit"
 alias bluetoothON="sudo systemctl enable --now bluetooth"
 
 alias wallpapers='echo "wave crystal blue stars swordgirl elise morgana"'
-alias wave='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/wallpapers/wave.jpg"'
+alias wave='hyprctl hyprpaper wallpaper "HDMI-A-1,/home/isaac/Pictures/iloveimg-converted/ilya-kuvshinov-img-7987.jpg"'
 alias crystal='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/wallpapers/Goddess-Mode.png"'
 alias blue='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/wallpapers/ruan-jia-ruan-jia-logo3.jpg"'
 alias stars='hyprctl hyprpaper wallpaper "HDMI-A-1,/mnt/backup-hd/wallpapers/oc_the_blackboard.png"'
@@ -164,3 +164,4 @@ ZSH_HIGHLIGHT_STYLES[unknown-token]='fg=1'
 # options like -S or --needed in orange (ANSI 3)
 ZSH_HIGHLIGHT_STYLES[single-hyphen-option]='fg=3'
 ZSH_HIGHLIGHT_STYLES[double-hyphen-option]='fg=3'
+export PATH="$PATH:$(go env GOPATH)/bin"
